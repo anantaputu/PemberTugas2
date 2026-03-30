@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F7FA">
+
+    <!-- Judul -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Macro Nutrient Calculator"
+        android:textColor="#212121"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp"/>
+
+    <!-- Input Berat -->
+    <EditText
+        android:id="@+id/inputBerat"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginBottom="16dp"
+        android:background="@android:drawable/edit_text"
+        android:hint="Masukkan berat badan (kg)"
+        android:inputType="numberDecimal"
+        android:minHeight="48dp"
+        android:padding="12dp"
+        android:textColor="#000000"
+        android:textColorHint="#888888"
+        android:autofillHints=""/>
+
+    <!-- Button -->
+    <Button
+        android:id="@+id/btnHitung"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginBottom="20dp"
+        android:backgroundTint="#3F51B5"
+        android:text="Hitung Gizi"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"/>
+
+    <!-- Output -->
+    <TextView
+        android:id="@+id/txtHasil"
+        android:layout_width="match_parent"
+        android:layout_height="154dp"
+        android:background="#FFFFFF"
+        android:elevation="4dp"
+        android:lineSpacingExtra="4dp"
+        android:minHeight="180dp"
+        android:padding="16dp"
+        android:text="Hasil perhitungan gizi akan muncul di sini"
+        android:textColor="#333333"
+        android:textSize="20sp" />
+
+</LinearLayout>

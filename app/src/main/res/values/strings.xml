@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">MacroCalculator</string>
+
+    <string name="hint_berat">Masukkan berat badan (kg)</string>
+    <string name="btn_hitung">Hitung Gizi</string>
+
+    <string name="hasil_macro">Kalori Harian: %1$.0f kcal\n\nProtein: %2$.1f gram\nLemak: %3$.1f gram\nKarbohidrat: %4$.1f gram</string>
+
+    <string name="error_kosong">Masukkan berat badan dulu!</string>
+    <string name="error_invalid">Berat harus lebih dari 0!</string>
+</resources>
